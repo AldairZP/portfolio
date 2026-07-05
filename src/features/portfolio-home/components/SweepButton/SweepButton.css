@@ -90,3 +90,20 @@
 .sweep-button:active {
     transform: translateY(1px);
 }
+
+/* ===== Touch devices: always filled ===== */
+@media (hover: none) {
+
+    .sweep-button--bottom,
+    .sweep-button--left {
+        color: var(--monolith-bg);
+    }
+
+    .sweep-button--bottom::before {
+        top: 0;
+    }
+
+    .sweep-button--left::before {
+        left: 0;
+    }
+}
