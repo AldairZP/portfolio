@@ -26,6 +26,8 @@ export function MonolithNav({ navItems, socialLinks }: MonolithNavProps) {
   const containerRef = useRef<HTMLUListElement>(null);
   const linkRefs = useRef<Map<string, HTMLAnchorElement>>(new Map());
   const observerRef = useRef<IntersectionObserver | null>(null);
+  const manualNavRef = useRef(false);
+  const manualNavTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   // Build a map from href → element id
   const sectionIds = navItems.map((item) => item.href.replace("#", ""));
@@ -46,6 +48,9 @@ export function MonolithNav({ navItems, socialLinks }: MonolithNavProps) {
 
     observerRef.current = new IntersectionObserver(
       (entries) => {
+        // Don't override active state during manual navigation
+        if (manualNavRef.current) return;
+
         entries.forEach((entry) => {
           visibilityMap.set(entry.target.id, entry.intersectionRatio);
         });
@@ -77,6 +82,9 @@ export function MonolithNav({ navItems, socialLinks }: MonolithNavProps) {
 
     return () => {
       observerRef.current?.disconnect();
+      if (manualNavTimerRef.current) {
+        clearTimeout(manualNavTimerRef.current);
+      }
     };
   }, [sectionIds.join(",")]);
 
@@ -119,6 +127,18 @@ export function MonolithNav({ navItems, socialLinks }: MonolithNavProps) {
     setTimeout(() => setCopied(false), 2000);
   }, []);
 
+  const handleNavClick = useCallback((href: string) => {
+    setMenuOpen(false);
+    setActiveHref(href);
+    manualNavRef.current = true;
+    if (manualNavTimerRef.current) {
+      clearTimeout(manualNavTimerRef.current);
+    }
+    manualNavTimerRef.current = setTimeout(() => {
+      manualNavRef.current = false;
+    }, 900);
+  }, []);
+
   return (
     <header className="monolith-header">
       <nav className="monolith-nav">
@@ -148,7 +168,7 @@ export function MonolithNav({ navItems, socialLinks }: MonolithNavProps) {
                   href={item.href}
                   ref={setLinkRef(item.href)}
                   className={`monolith-nav-link ${item.href === activeHref ? "is-active" : ""}`}
-                  onClick={() => setMenuOpen(false)}
+                  onClick={() => handleNavClick(item.href)}
                 >
                   {item.label}
                 </a>
