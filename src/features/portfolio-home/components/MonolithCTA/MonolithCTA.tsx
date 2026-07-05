@@ -1,11 +1,15 @@
+import cvPdf from "../../../../assets/portfolio-home/Jonathan_Aldair_Zapata_Ponciano_CV.pdf";
+
 export function MonolithCTA() {
   return (
     <section className="monolith-section monolith-reveal">
-      <a className="monolith-cta" href="#contact">
-        <h3>Want To See More Recent Work?</h3>
+      <a className="monolith-cta" href={cvPdf} download>
+        <h3>Download CV</h3>
 
         <span>
-          Visit Digital Archive <strong aria-hidden="true">→</strong>
+          <strong aria-hidden="true"> ↓ </strong>
+          Jonathan Zapata
+          <strong aria-hidden="true"> ↓ </strong>
         </span>
       </a>
     </section>

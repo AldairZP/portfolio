@@ -1,4 +1,5 @@
 import type { ProjectItem } from "../../theMonolithData";
+import { SweepButton } from "../SweepButton/SweepButton";
 
 type ProjectCardProps = {
   item: ProjectItem;
@@ -18,9 +19,9 @@ export function ProjectCard({ item }: ProjectCardProps) {
           <p>{item.description}</p>
         </div>
 
-        <a href={item.href} className="monolith-button monolith-button-link">
+        <SweepButton href={item.href} direction="left">
           Explore
-        </a>
+        </SweepButton>
       </div>
     </article>
   );

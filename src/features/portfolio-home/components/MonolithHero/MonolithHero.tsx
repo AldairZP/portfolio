@@ -12,7 +12,7 @@ export function MonolithHero({
   imageAlt,
 }: MonolithHeroProps) {
   return (
-    <section className="monolith-hero monolith-reveal">
+    <section className="monolith-hero monolith-reveal" id="hero">
       <div className="monolith-hero-copy">
         <h1>
           {title.map((line, i) => (
@@ -24,10 +24,6 @@ export function MonolithHero({
         </h1>
 
         <p>{description}</p>
-
-        <button type="button" className="monolith-button">
-          View Archive
-        </button>
       </div>
 
       <figure className="monolith-hero-media monolith-grayscale-hover">

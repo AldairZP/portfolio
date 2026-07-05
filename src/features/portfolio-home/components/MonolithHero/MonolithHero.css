@@ -2,13 +2,15 @@
 
 .monolith-hero {
     display: grid;
+    grid-template-columns: 4fr 3fr;
     gap: 2.5rem;
+    align-items: center;
 }
 
 .monolith-hero-copy h1 {
     margin: 0;
     font-family: 'Space Grotesk', sans-serif;
-    font-size: clamp(2.1rem, 8vw, 4.35rem);
+    font-size: clamp(2.1rem, 8vw, 3rem);
     line-height: 0.94;
     letter-spacing: -0.04em;
     text-transform: uppercase;
@@ -16,22 +18,28 @@
 
 .monolith-hero-copy p {
     max-width: 40ch;
-    margin-top: 2.3rem;
-    margin-bottom: 2.2rem;
-    font-size: 0.85rem;
-    line-height: 1.7;
+    margin-top: 1.6rem;
+    margin-bottom: 1.8rem;
+    font-size: 0.78rem;
+    line-height: 1.6;
+    color: var(--monolith-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
 }
 
 .monolith-hero-media {
     margin: 0;
-    border: var(--monolith-border);
     overflow: hidden;
-    aspect-ratio: 16 / 9;
-    background: var(--monolith-card);
+    aspect-ratio: 9 / 9;
+    background: transparent;
 }
 
 .monolith-hero-media img {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    transform: none !important;
+    transition: none;
+    color: none;
+    background-color: none;
 }

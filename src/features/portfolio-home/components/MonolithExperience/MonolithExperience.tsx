@@ -6,7 +6,7 @@ type MonolithExperienceProps = {
 
 export function MonolithExperience({ experiences }: MonolithExperienceProps) {
   return (
-    <section className="monolith-section monolith-reveal" id="archive">
+    <section className="monolith-section monolith-reveal" id="experience">
       <div className="monolith-section-headline">
         <h2>Experience</h2>
       </div>

@@ -6,7 +6,6 @@ import projectThreeImage from "../../assets/portfolio-home/the-monolith/image-02
 export type NavItem = {
   label: string;
   href: string;
-  active?: boolean;
 };
 
 export type ProjectItem = {
@@ -31,18 +30,17 @@ export type EducationItem = {
 };
 
 export const hero = {
-  title: "Visual Aldair For Precision",
-  description:
-    "I am a designer and creative engineer focused on structural integrity and editorial clarity. My work explores the intersection of neo-brutalist architecture and high-fidelity digital systems.",
+  title: "Jonathan Zapata",
+  description: `Building reliable, scalable software—clean architecture, CI/CD, and systems that last.`,
   image: heroImage,
   imageAlt:
-    "Brutalist architecture with sharp concrete geometry and hard shadows",
+    "Black and white illustration of a vintage IBM personal computer with keyboard",
 };
 
 export const navItems: NavItem[] = [
-  { label: "Index", href: "#index", active: true },
-  { label: "Archive", href: "#archive" },
   { label: "About", href: "#about" },
+  { label: "Experience", href: "#experience" },
+  { label: "Education", href: "#education" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -53,7 +51,7 @@ export const projects: ProjectItem[] = [
     title: "Metropolitan Grid",
     description: "A systematic overhaul of urban information architecture.",
     image: projectOneImage,
-    alt: "High contrast aerial city layout with hard-edged architecture",
+    alt: "Brutalist concrete building corner under a clear blue sky",
     href: "#",
   },
   {
@@ -62,7 +60,7 @@ export const projects: ProjectItem[] = [
     title: "Monolith UI",
     description: "Experimental design system built on 2px boundaries.",
     image: projectTwoImage,
-    alt: "Modular interface composition with rigid blocks and monochrome accents",
+    alt: "Dark graphic composition reading 01 with the caption Safe for work",
     href: "#",
   },
   {
@@ -71,7 +69,7 @@ export const projects: ProjectItem[] = [
     title: "Synthetic Nature",
     description: "Exploration of procedural generation and organic forms.",
     image: projectThreeImage,
-    alt: "Abstract procedural forms blending geometric and organic structures",
+    alt: "Metallic monolithic facade with a central door and side-mounted utility panels",
     href: "#",
   },
   {
@@ -81,48 +79,40 @@ export const projects: ProjectItem[] = [
     description:
       "Investigating the spatial depth within structural minimalist architecture.",
     image: heroImage,
-    alt: "Architectural corridor with long linear perspective and deep shadows",
+    alt: "Black and white illustration of a vintage IBM personal computer with keyboard",
     href: "#",
   },
 ];
 
 export const experiences: ExperienceItem[] = [
   {
-    role: "Lead Design Technologist",
-    company: "The Monolith Studio / London",
-    timeline: "2022 — Pres.",
-  },
-  {
-    role: "Senior Creative Engineer",
-    company: "Grid Systems Agency / NY",
-    timeline: "2019 — 2022",
-  },
-  {
-    role: "Interaction Designer",
-    company: "Brutal Digital / Berlin",
-    timeline: "2017 — 2019",
+    role: "Software Developer",
+    company: "Daimler Truck",
+    timeline: "08/2025 - 07/2026",
   },
 ];
 
 export const technologies = [
+  "C#",
+  "Python",
   "TypeScript",
+  "JavaScript",
+  "ASP.NET",
   "React",
-  "Tailwind",
-  "Figma",
-  "Cinema 4D",
-  "Node.js",
-  "WebGPU",
-  "GLSL",
+  "MySQL",
+  "SQL Server",
+  "Docker",
+  "Kubernetes",
+  "GitHub Actions",
+  "Git",
+  "Bash",
+  "Linux",
 ];
 
 export const education: EducationItem[] = [
   {
-    degree: "MSc Computational Design",
-    institution: "Royal College of Art / 2017",
-  },
-  {
-    degree: "BFA Graphic Engineering",
-    institution: "Bauhaus-Universitat Weimar / 2015",
+    degree: "Bachelor's Degree in Computer Systems Engineering",
+    institution: "Universidad Autonoma de Coahuila / 01/2022 - 07/2026",
   },
 ];
 
@@ -132,7 +122,10 @@ export type SocialLink = {
 };
 
 export const socialLinks: SocialLink[] = [
-  { label: "LinkedIn", href: "https://linkedin.com/in/jonathanzapata" },
-  { label: "GitHub", href: "https://github.com/jonathanzapata" },
-  { label: "Email", href: "mailto:jonathan@themonolith.co" },
+  {
+    label: "LinkedIn",
+    href: "https://www.linkedin.com/in/jonathan-zapata-ponciano-676a511a7/",
+  },
+  { label: "GitHub", href: "https://github.com/AldairZP" },
+  { label: "Email", href: "#" },
 ];

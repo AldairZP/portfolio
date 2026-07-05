@@ -6,7 +6,7 @@ type MonolithEducationProps = {
 
 export function MonolithEducation({ education }: MonolithEducationProps) {
   return (
-    <section className="monolith-section monolith-reveal">
+    <section className="monolith-section monolith-reveal" id="education">
       <div className="monolith-section-headline">
         <h2>Education</h2>
       </div>

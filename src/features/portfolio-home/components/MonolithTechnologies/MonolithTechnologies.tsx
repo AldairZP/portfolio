@@ -13,7 +13,9 @@ export function MonolithTechnologies({
 
       <ul className="monolith-tech-grid">
         {technologies.map((technology) => (
-          <li key={technology}>{technology}</li>
+          <li key={technology}>
+            <span>{technology}</span>
+          </li>
         ))}
       </ul>
     </section>

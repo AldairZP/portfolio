@@ -41,9 +41,33 @@
     padding: 1rem;
 }
 
-.monolith-newsletter input:focus-visible {
+.monolith-newsletter input:focus-visible,
+.monolith-newsletter textarea:focus-visible {
     outline: 2px solid var(--monolith-ink);
     outline-offset: 2px;
+}
+
+.monolith-newsletter textarea {
+    border: var(--monolith-border);
+    background: transparent;
+    color: var(--monolith-ink);
+    font: inherit;
+    text-transform: none;
+    letter-spacing: 0.04em;
+    padding: 1rem;
+    resize: vertical;
+    min-height: 120px;
+}
+
+.monolith-contact-feedback {
+    margin: 0;
+    font-size: 0.8rem;
+    letter-spacing: 0.04em;
+    color: var(--monolith-ink);
+}
+
+.monolith-contact-feedback--error {
+    color: #c44;
 }
 
 .monolith-button-solid {

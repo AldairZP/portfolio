@@ -1,0 +1,45 @@
+/* ===== MonolithMobileSocial ===== */
+
+.monolith-mobile-social {
+    display: none;
+    position: fixed;
+    bottom: 1rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 30;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(250, 249, 246, 0.92);
+    backdrop-filter: blur(3px);
+    border: var(--monolith-border);
+    border-radius: 999px;
+    padding: 0.5rem 0.75rem;
+}
+
+.monolith-mobile-social__email {
+    position: relative;
+}
+
+.monolith-mobile-social__toast {
+    position: absolute;
+    bottom: calc(100% + 6px);
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--monolith-ink);
+    color: var(--monolith-bg);
+    font-family: 'Space Mono', monospace;
+    font-size: 0.6rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    padding: 0.3rem 0.6rem;
+    white-space: nowrap;
+    pointer-events: none;
+    animation: monolith-toast-in 200ms ease forwards;
+}
+
+/* ===== Mobile: ≤768px ===== */
+@media (max-width: 768px) {
+    .monolith-mobile-social {
+        display: flex;
+    }
+}

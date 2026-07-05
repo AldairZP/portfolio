@@ -13,9 +13,41 @@
     border: var(--monolith-border);
     text-align: center;
     padding: 1rem 0.5rem;
-    font-size: 0.66rem;
+    font-family: 'Space Mono', monospace;
+    font-size: 0.72rem;
     text-transform: uppercase;
     font-weight: 700;
-    letter-spacing: 0.2em;
-    background: var(--monolith-bg);
+    letter-spacing: 0.18em;
+    background: var(--monolith-ink);
+    color: var(--monolith-bg);
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    transition:
+        background-color 300ms ease,
+        color 300ms ease;
+    cursor: default;
+}
+
+.monolith-tech-grid li:hover {
+    background: transparent;
+    color: var(--monolith-ink);
+}
+
+.monolith-tech-grid li span {
+    position: relative;
+    z-index: 1;
+}
+
+/* ===== Mobile: ≤768px ===== */
+@media (max-width: 768px) {
+    .monolith-tech-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.5rem;
+    }
+
+    .monolith-tech-grid li {
+        font-size: 0.64rem;
+        padding: 0.85rem 0.4rem;
+    }
 }
