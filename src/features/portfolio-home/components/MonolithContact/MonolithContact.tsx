@@ -5,7 +5,7 @@ type MonolithContactProps = {
   onSubmit: (event: FormEvent<HTMLFormElement>) => void;
 };
 
-const CONTACT_ENDPOINT = "https://api.example.com/v1/contact"; // TODO: replace with real endpoint
+const CONTACT_ENDPOINT = "https://portfolio.aldairzp.dev/api/contact";
 
 export function MonolithContact({ onSubmit }: MonolithContactProps) {
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">(
