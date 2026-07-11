@@ -1,4 +1,4 @@
-import cvPdf from "../../../../assets/portfolio-home/Jonathan_Aldair_Zapata_Ponciano_CV.pdf";
+import cvPdf from "../../../../assets/portfolio-home/Jonathan_Aldair_Zapata_Ponciano_CV_Web.pdf";
 
 export function MonolithCTA() {
   return (

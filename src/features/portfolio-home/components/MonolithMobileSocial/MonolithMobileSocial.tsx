@@ -1,7 +1,7 @@
 import { useCallback, useState } from "react";
 import { SweepButton } from "../SweepButton/SweepButton";
 import { SocialIcon } from "../SocialIcon/SocialIcon";
-import cvPdf from "../../../../assets/portfolio-home/Jonathan_Aldair_Zapata_Ponciano_CV.pdf";
+import cvPdf from "../../../../assets/portfolio-home/Jonathan_Aldair_Zapata_Ponciano_CV_Web.pdf";
 import "./MonolithMobileSocial.css";
 
 const EMAIL_ADDRESS = "Jonathan.Aldair.Work@gmail.com";

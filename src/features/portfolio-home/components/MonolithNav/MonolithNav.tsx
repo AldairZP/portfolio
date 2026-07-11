@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import type { NavItem, SocialLink } from "../../theMonolithData";
 import { SocialIcon } from "../SocialIcon/SocialIcon";
 import { SweepButton } from "../SweepButton/SweepButton";
-import cvPdf from "../../../../assets/portfolio-home/Jonathan_Aldair_Zapata_Ponciano_CV.pdf";
+import cvPdf from "../../../../assets/portfolio-home/Jonathan_Aldair_Zapata_Ponciano_CV_Web.pdf";
 
 const EMAIL_ADDRESS = "Jonathan.Aldair.Work@gmail.com";
 
