@@ -49,7 +49,7 @@ export function MonolithFooter({ socialLinks }: MonolithFooterProps) {
       </div>
 
       <div className="monolith-shell monolith-footer-note">
-        <p>© 2026 Jonathan Zapata. Built with clean architecture.</p>
+        <p>2026 Jonathan Zapata</p>
       </div>
     </footer>
   );
