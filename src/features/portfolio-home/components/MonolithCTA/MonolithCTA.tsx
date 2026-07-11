@@ -3,7 +3,11 @@ import cvPdf from "../../../../assets/portfolio-home/Jonathan_Aldair_Zapata_Ponc
 export function MonolithCTA() {
   return (
     <section className="monolith-section monolith-reveal">
-      <a className="monolith-cta" href={cvPdf} download>
+      <a
+        className="monolith-cta"
+        href={cvPdf}
+        download="Jonathan_Aldair_Zapata_Ponciano_CV_Web.pdf"
+      >
         <h3>Download CV</h3>
 
         <span>

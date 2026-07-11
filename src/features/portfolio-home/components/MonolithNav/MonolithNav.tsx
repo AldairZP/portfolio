@@ -223,7 +223,7 @@ export function MonolithNav({ navItems, socialLinks }: MonolithNavProps) {
                 rounded
                 direction="bottom"
                 href={cvPdf}
-                download
+                download="Jonathan_Aldair_Zapata_Ponciano_CV_Web.pdf"
                 ariaLabel="Download CV"
               >
                 <SocialIcon name="File" />

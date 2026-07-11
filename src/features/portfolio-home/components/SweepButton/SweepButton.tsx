@@ -17,8 +17,8 @@ type SweepButtonProps = {
   target?: string;
   /** Link rel (e.g. noopener noreferrer) */
   rel?: string;
-  /** Download attribute for <a> */
-  download?: boolean;
+  /** Download attribute for <a> — string sets the filename, true uses default */
+  download?: boolean | string;
   /** Extra class names */
   className?: string;
   /** Disabled state */
